@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "imposter",
+  "version": "${version}",
+  "name": "Imposter",
+  "description": "Command-only roleplay message shortcuts using tellraw.",
+  "authors": ["Imposter"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.imposter.ImposterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
