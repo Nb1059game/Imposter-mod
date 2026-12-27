@@ -18,6 +18,6 @@ I don't know what i'm doing with my time anymore
 
 ## Server permissions
 
-The mod sends client-side `/tellraw` commands. The server must permit the player to execute `/tellraw` (usually operator/cheats permission). It does not bypass server permissions (lowkey gotta find a way to make that possible, but I don't got time to do that right now)
+The mod sends client-side `/tellraw` commands. The server must permit the player to execute `/tellraw` (usually operator/cheats permission). It does not bypass server permissions (lowkey gotta make that possible)
 
 `/impmsg` targets one player with `/tellraw`, formatted using the vanilla incoming-whisper translation. It is not a real `/msg` packet (duh)
