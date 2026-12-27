@@ -5,7 +5,7 @@ A client-side mod that creates fake player messages.
 ## Commands
 
 - `/imp <name> <message>` — broadcasts a message using Minecraft's built-in `chat.type.text` translation.
-- `/impmsg <to> <name> <message>` — sends the recipient the built-in incoming private-message translation.
+- `/impmsg <to> <name> <message>` — sends the player the built-in incoming private-message translation.
 
 Examples:
 
